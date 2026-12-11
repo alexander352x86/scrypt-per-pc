@@ -1,0 +1,12 @@
+# risultati e log generati dagli script
+*.csv
+*.log
+log/
+log_basi/
+log_*.txt
+diagnostica_login.txt
+disattivati/
+# firmware e programmi di terzi
+*.bin
+*.exe
+*.zip

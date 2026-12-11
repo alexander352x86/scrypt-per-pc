@@ -1,0 +1,6 @@
+PASSO 2: METTI IN QUESTA CARTELLA IL FILE DEL FIRMWARE (.bin)
+
+Il firmware NON e' incluso nel repository (e' grande e appartiene a Grandstream).
+Scaricalo dal sito ufficiale: https://www.grandstream.com/support/firmware
+Estrai lo .zip e metti il file .bin qui dentro (va bene anche in una sottocartella).
+Il README.md di questa cartella dice quale file serve.

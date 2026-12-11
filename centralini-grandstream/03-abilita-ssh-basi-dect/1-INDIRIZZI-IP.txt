@@ -1,0 +1,15 @@
+# =====================================================================
+#  PASSO 1: SCRIVI QUI SOTTO GLI INDIRIZZI IP DELLE BASI DECT (DP750/DP752/DP755)
+# =====================================================================
+#  - Uno per riga.
+#  - Le righe che iniziano con # vengono ignorate (sono commenti).
+#  - Per saltare un indirizzo senza cancellarlo, mettici # davanti.
+#  - Gli indirizzi qui sotto sono SOLO ESEMPI: togli il # e metti i tuoi.
+#  - Se un apparato ha utente/password diversi dagli altri:  IP,utente,password
+#
+#  Esempi:
+# 192.168.1.20
+# 192.168.2.20
+# 192.168.3.20,admin,password-diversa
+# =====================================================================
+

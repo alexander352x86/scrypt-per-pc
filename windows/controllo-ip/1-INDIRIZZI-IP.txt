@@ -1,0 +1,16 @@
+# =====================================================================
+#  PASSO 1: SCRIVI QUI SOTTO GLI INDIRIZZI IP DA CONTROLLARE
+# =====================================================================
+#  - Uno per riga.
+#  - Le righe che iniziano con # vengono ignorate (sono commenti).
+#  - Per saltare un indirizzo senza cancellarlo, mettici # davanti.
+#  - Gli indirizzi qui sotto sono SOLO ESEMPI: togli il # e metti i tuoi.
+#  - Puoi incollare righe intere da Excel: lo script trova da solo l'IP.
+#    La prima parola della riga diventa il nome (es. Stampante-ufficio).
+#
+#  Esempi:
+# 192.168.1.1
+# 192.168.1.2
+# Stampante-ufficio 192.168.1.3
+# =====================================================================
+
