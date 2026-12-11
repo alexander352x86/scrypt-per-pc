@@ -10,3 +10,11 @@ disattivati/
 *.bin
 *.exe
 *.zip
+# cartelle generate dagli script
+backup/
+report/
+platform-tools/
+disattivate_*.txt
+app_sulla_tv.txt
+# la tabella password vuota (modello) si pubblica, ma mai una compilata: controlla prima di fare commit!
+!1-TABELLA-PASSWORD.csv

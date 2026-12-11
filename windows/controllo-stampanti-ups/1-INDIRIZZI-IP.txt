@@ -1,0 +1,15 @@
+# =====================================================================
+#  PASSO 1: SCRIVI QUI SOTTO GLI INDIRIZZI IP DI STAMPANTI E UPS
+# =====================================================================
+#  - Uno per riga.
+#  - Le righe che iniziano con # vengono ignorate (sono commenti).
+#  - Per saltare un indirizzo senza cancellarlo, mettici # davanti.
+#  - Gli indirizzi qui sotto sono SOLO ESEMPI: togli il # e metti i tuoi.
+#  - Puoi incollare righe da Excel: la prima parola diventa il nome (es. Stampante-cassa).
+#
+#  Esempi:
+# 192.168.1.1
+# Stampante-cassa 192.168.1.2
+# UPS-armadio 192.168.1.3
+# =====================================================================
+

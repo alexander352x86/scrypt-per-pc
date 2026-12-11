@@ -1,0 +1,5 @@
+# PASSO 1: scrivi qui sotto l'indirizzo IP della TV (uno solo).
+# Lo trovi sulla TV in Impostazioni > Rete e Internet > (la tua rete).
+# Esempio:
+# 192.168.1.50
+

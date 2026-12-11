@@ -12,6 +12,9 @@ Script PowerShell per gestire **tanti centralini Grandstream UCM** (UCM6301, UCM
 | [06-info-dispositivi-ucm](06-info-dispositivi-ucm) | Elenco telefoni, basi e citofoni di ogni centralino | Si | No |
 | [07-info-basi-dect](07-info-basi-dect) | Basi DECT e cordless registrati | Si | No |
 | [08-aggiorna-basi-dect](08-aggiorna-basi-dect) | Aggiorna il firmware delle basi DECT | Si | **Si, le riavvia** |
+| [09-backup-ucm](09-backup-ucm) | Backup della configurazione di ogni centralino, scaricato sul PC | Si | Solo le impostazioni di backup |
+| [10-interni-offline-ucm](10-interni-offline-ucm) | Quali telefoni e cordless non sono registrati | Si | No |
+| [11-cambio-password-basi-dect](11-cambio-password-basi-dect) | Cambia la password admin delle basi da una tabella | Si | **Si** |
 
 ## Da dove iniziare
 

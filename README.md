@@ -13,10 +13,19 @@ Raccolta di script **Windows (PowerShell e batch)** che uso per lavoro: assisten
 | [ripara-ricerca-windows](windows/ripara-ricerca-windows) | Sistema la ricerca del menu Start che gira a vuoto |
 | [pulizia-compute-stick](windows/pulizia-compute-stick) | Alleggerisce PC lenti / Intel Compute Stick |
 | [tasto-blocco](windows/tasto-blocco) | Win+L spegne lo schermo invece di bloccare il PC |
+| [inventario-pc](windows/inventario-pc) | Inventario completo dei PC: seriale, RAM, dischi, Windows, aggiornamenti, IP |
+| [controllo-stampanti-ups](windows/controllo-stampanti-ups) | Toner delle stampanti e batteria degli UPS via SNMP |
+| [diagnosi-pc-cliente](windows/diagnosi-pc-cliente) | Report di diagnosi: dischi, batteria, driver, schermate blu, antivirus |
 
 ### [centralini-grandstream/](centralini-grandstream) — Centralini UCM e basi DECT
 
-Info, SSH, stato e **aggiornamento firmware in massa** di centralini Grandstream UCM63xx e basi DECT DP75x. Vedi il [README della cartella](centralini-grandstream).
+Info, SSH, stato, **backup**, **interni offline**, cambio password delle basi e **aggiornamento firmware in massa** di centralini Grandstream UCM63xx e basi DECT DP75x. Vedi il [README della cartella](centralini-grandstream).
+
+### [tv/](tv) — TV e chiavette
+
+| Cartella | Cosa fa |
+|---|---|
+| [debloat-tv-adb](tv/debloat-tv-adb) | Disattiva le app inutili su Google TV / Android TV via ADB (reversibile) |
 
 ## Come si usa (vale per tutti)
 

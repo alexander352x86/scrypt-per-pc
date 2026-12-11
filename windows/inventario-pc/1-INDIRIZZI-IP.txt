@@ -1,0 +1,15 @@
+# =====================================================================
+#  PASSO 1: SCRIVI QUI SOTTO I NOMI DEI PC O I LORO INDIRIZZI IP
+# =====================================================================
+#  - Uno per riga.
+#  - Le righe che iniziano con # vengono ignorate (sono commenti).
+#  - Per saltare un indirizzo senza cancellarlo, mettici # davanti.
+#  - Gli indirizzi qui sotto sono SOLO ESEMPI: togli il # e metti i tuoi.
+#  - Se lasci il file cosi' (solo commenti), lo script legge solo il PC su cui lo lanci.
+#
+#  Esempi:
+# PC-UFFICIO-01
+# 192.168.1.1
+# 192.168.1.2
+# =====================================================================
+

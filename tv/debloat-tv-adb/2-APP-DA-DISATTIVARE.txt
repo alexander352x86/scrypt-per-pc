@@ -1,0 +1,30 @@
+# =====================================================================
+#  PASSO 2: APP DA DISATTIVARE SULLA TV
+# =====================================================================
+#  - Un nome di app (pacchetto) per riga.
+#  - Le righe con # davanti NON vengono toccate: togli il # per disattivarle.
+#  - Le app vengono DISATTIVATE, non cancellate: si riattivano con 3-AVVIA.bat -Ripristina
+#  - Per vedere TUTTE le app della tua TV: 3-AVVIA.bat -Elenco  (crea app_sulla_tv.txt)
+#  - Le app che non ci sono sulla TV vengono saltate.
+# =====================================================================
+
+# ---- Consigliate: non servono a quasi nessuno ----
+com.google.android.feedback            # invio feedback a Google
+com.google.android.play.games          # Google Play Giochi
+com.google.android.marvin.talkback     # TalkBack (lettore schermo per non vedenti)
+com.android.printspooler               # servizio di stampa (su una TV non serve)
+
+# ---- Facoltative: togli il # solo se NON le usi ----
+# com.google.android.youtube.tvmusic   # YouTube Music
+# com.netflix.ninja                    # Netflix
+# com.amazon.amazonvideo.livingroom    # Prime Video
+# com.disney.disneyplus                # Disney+
+# com.spotify.tv.android               # Spotify
+# com.google.android.apps.mediashell   # Chromecast integrato (niente piu' "trasmetti" dal telefono)
+
+# ---- ATTENZIONE: solo se sai cosa fai ----
+# com.google.android.katniss           # Assistente Google / ricerca vocale
+# com.google.android.videos            # app "Google TV" (su alcune TV serve per i suggerimenti)
+
+# ---- App del produttore (TCL, Xiaomi...): ----
+# usa 3-AVVIA.bat -Elenco, guarda app_sulla_tv.txt e copia qui sotto quelle che vuoi spegnere.
