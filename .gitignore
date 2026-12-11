@@ -18,3 +18,9 @@ disattivate_*.txt
 app_sulla_tv.txt
 # la tabella password vuota (modello) si pubblica, ma mai una compilata: controlla prima di fare commit!
 !1-TABELLA-PASSWORD.csv
+# dati generati da buongiorno, salute, riparazioni, rete
+buongiorno.html
+storico_salute.csv
+programmi-chiusi.txt
+dati/
+rete_*.csv

@@ -1,0 +1,7 @@
+﻿# PASSO 1 (facoltativo): i tuoi dispositivi, uno per riga:  MAC;nome
+# Non serve scriverli a mano: alla prima scansione lo script ti chiede un nome per ogni
+# dispositivo sconosciuto e lo aggiunge qui da solo.
+# Esempi:
+# AA-BB-CC-11-22-33;TV salotto
+# AA-BB-CC-44-55-66;iPhone di Marco
+

@@ -1,0 +1,18 @@
+﻿# PASSO 1: i dati del negozio, stampati su ricevute e messaggi.  CHIAVE = valore
+
+NOME = Il mio negozio
+INDIRIZZO = Via Roma 1, Citta'
+TELEFONO = 000 0000000
+
+# prefisso internazionale per WhatsApp (Italia = 39)
+PREFISSO = 39
+
+# lettera davanti al numero di riparazione (R2026-0001)
+PREFISSO_NUMERO = R
+
+# misura dell'etichetta in millimetri (62 x 29 = etichette Brother QL standard)
+ETICHETTA_MM_LARGHEZZA = 62
+ETICHETTA_MM_ALTEZZA = 29
+
+# condizioni stampate in piccolo sulla ricevuta (una riga)
+CONDIZIONI = Il dispositivo va ritirato entro 90 giorni dalla comunicazione di fine lavoro. Si consiglia di fare un backup dei dati prima della consegna: il negozio non risponde della perdita di dati.

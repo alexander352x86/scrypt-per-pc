@@ -1,0 +1,14 @@
+﻿# PASSO 1: impostazioni del Buongiorno.  CHIAVE = valore
+
+# la tua citta' (per il meteo)
+CITTA = Roma
+
+# il tuo nome (facoltativo, per il saluto)
+NOME =
+
+# link iCal SEGRETO del tuo calendario (vedi README). Lascia vuoto se non vuoi gli appuntamenti.
+CALENDARIO =
+
+# notizie: link RSS (ANSA di default). Altri: https://www.ansa.it/puglia/notizie/puglia_rss.xml
+NOTIZIE = https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml
+QUANTE_NOTIZIE = 8

@@ -1,0 +1,9 @@
+﻿# PASSO 1: programmi da CHIUDERE quando entri in modalita' gioco.
+# Il nome del programma, uno per riga (lo trovi in Gestione attivita' > Dettagli, senza .exe).
+# Vengono riaperti da LAVORO.bat.
+OneDrive
+Teams
+ms-teams
+Outlook
+# Spotify
+# chrome

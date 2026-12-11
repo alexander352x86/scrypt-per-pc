@@ -1,0 +1,4 @@
+﻿# PASSO 2 (facoltativo): giochi da far girare SEMPRE sulla scheda video NVIDIA.
+# Il percorso completo del .exe del gioco, uno per riga. Esempi:
+# C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64\cs2.exe
+# C:\Riot Games\VALORANT\live\VALORANT.exe

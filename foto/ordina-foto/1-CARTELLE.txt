@@ -1,0 +1,7 @@
+﻿# PASSO 1: le due cartelle.  CHIAVE = percorso
+
+# DA: dove hai copiato le foto dal telefono (es. la cartella dell'importazione dell'iPhone)
+DA = C:\Users\IlTuoNome\Pictures\Importate
+
+# A: l'archivio ordinato (viene creato se non c'e'). Va bene anche un disco esterno.
+A = C:\Users\IlTuoNome\Pictures\Archivio foto

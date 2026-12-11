@@ -28,6 +28,32 @@ Info, SSH, stato, **backup**, **interni offline**, cambio password delle basi e 
 |---|---|
 | [debloat-tv-adb](tv/debloat-tv-adb) | Disattiva le app inutili su Google TV / Android TV via ADB (reversibile) |
 
+### [casa/](casa) — Casa
+
+| Cartella | Cosa fa |
+|---|---|
+| [dispositivi-rete](casa/dispositivi-rete) | Chi e' connesso alla rete, con avviso quando entra un dispositivo sconosciuto |
+| [buongiorno](casa/buongiorno) | All'accensione: meteo, appuntamenti del calendario e notizie |
+
+### [pc/](pc) — Il tuo portatile
+
+| Cartella | Cosa fa |
+|---|---|
+| [modalita-gioco-lavoro](pc/modalita-gioco-lavoro) | Un clic per massime prestazioni (gioco) o per tornare normale (lavoro) |
+| [salute-portatile](pc/salute-portatile) | Batteria, disco e temperature con storico: ti avvisa se qualcosa peggiora |
+
+### [foto/](foto) — Foto
+
+| Cartella | Cosa fa |
+|---|---|
+| [ordina-foto](foto/ordina-foto) | Foto e video in archivio per anno/mese, rinominati con la data dello scatto, senza doppioni |
+
+### [negozio/](negozio) — Laboratorio riparazioni
+
+| Cartella | Cosa fa |
+|---|---|
+| [gestione-riparazioni](negozio/gestione-riparazioni) | Accettazione con ricevuta ed etichetta QR + registro con avviso al cliente su WhatsApp |
+
 ## Come si usa (vale per tutti)
 
 1. Scarica il repository: pulsante verde **Code → Download ZIP**, poi estrai lo zip.
