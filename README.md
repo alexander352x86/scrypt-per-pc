@@ -16,6 +16,7 @@ Raccolta di script **Windows (PowerShell e batch)** che uso per lavoro: assisten
 | [inventario-pc](windows/inventario-pc) | Inventario completo dei PC: seriale, RAM, dischi, Windows, aggiornamenti, IP |
 | [controllo-stampanti-ups](windows/controllo-stampanti-ups) | Toner delle stampanti e batteria degli UPS via SNMP |
 | [diagnosi-pc-cliente](windows/diagnosi-pc-cliente) | Report di diagnosi: dischi, batteria, driver, schermate blu, antivirus |
+| [riordina-download](windows/riordina-download) | Riordina la cartella Download per tipo e manda i doppioni nel Cestino (annullabile) |
 
 ### [centralini-grandstream/](centralini-grandstream) — Centralini UCM e basi DECT
 
